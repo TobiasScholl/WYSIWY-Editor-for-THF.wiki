@@ -30,20 +30,24 @@
 * About
 
 ### Editor
-* Synchronize THF WYS CodeAreas
-* Syntax Highlighting
+* Synchronize THF and WYS areas
+  + Start out with one by one character replacement e.g. [ becomes space or => becomes space arrow etc.
+* Parsing
+  + Map nodes to position in THF area
+* Syntax highlighting
+  + Use Parse tree, not pattern matching
 * THF sentence selection
   + Checkbox near line numbering
   + Therefore customize class LineNumberFactory
 
 ### Sidekick left
-* File browser (for the current working directory)
-* Structural view of the Problem. List
- * Axioms
- * Conjectures
- * Definitions
- * Types
-
+* File browser
+  + Only for the current working directory
+* Structural view of the problem. List the following:
+ + Axioms
+ + Conjectures
+ + Definitions
+ + Types
 
 ### Prover
 * Integrate Leo2
