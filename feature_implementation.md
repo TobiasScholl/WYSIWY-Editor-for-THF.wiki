@@ -33,8 +33,8 @@
 * Synchronize THF WYS CodeAreas
 * Syntax Highlighting
 * THF sentence selection
- ** Checkbox near line numbering
- * Therefore customize class LineNumberFactory
+ + Checkbox near line numbering
+ + Therefore customize class LineNumberFactory
 
 ### Sidekick left
 * File browser (for the current working directory)
