@@ -10,3 +10,43 @@
 
 ### Axiom/conjecture selection
 * add a checkbox near each line number
+
+
+
+## Features
+
+### Menu File
+* Open File
+* Save File
+* Exit (what happens here)
+
+### Menu Edit
+* Find/Replace
+
+### Menu Prover
+* Run
+
+### Menu Help
+* About
+
+### Editor
+* Synchronize THF WYS CodeAreas
+* Syntax Highlighting
+* THF sentence selection
+ * Checkbox near line numbering
+ * Therefore customize class LineNumberFactory
+
+### Sidekick left
+* File browser (for the current working directory)
+* Structural view of the Problem. List
+ * Axioms
+ * Conjectures
+ * Definitions
+ * Types
+
+
+### Prover
+* Integrate Leo2
+* Integrate Leo3
+* Integrate Nitpick
+* Integrate Satallax
