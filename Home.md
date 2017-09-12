@@ -1,6 +1,6 @@
 # Editor
 ## [Feature Implementation](feature_implementation)
-## [User documentation](User documentation)
+## [User documentation](user_documentation)
 ## Developer documentation
 
 # Prover
