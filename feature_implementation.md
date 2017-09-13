@@ -26,9 +26,12 @@
   + Start out with one by one character replacement e.g. [ becomes space or => becomes space arrow etc.
 * Parsing
   + Map nodes to position in THF area
+
     Nodes have fields for line, position in line, start and end position which is filled by parser.DefaultTreeListener
+
 * Syntax highlighting
   + Use Parse tree, not pattern matching
+
 * THF sentence selection
   + Checkbox near line numbering
   + Therefore customize class LineNumberFactory
