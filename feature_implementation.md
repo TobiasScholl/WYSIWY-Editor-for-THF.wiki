@@ -50,3 +50,4 @@
 * Integrate Leo3
 * Integrate Nitpick
 * Integrate Satallax
+* TPTP remote prover access
