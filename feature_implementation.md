@@ -27,7 +27,7 @@
 * Parsing
   + Map nodes to position in THF area
 
-    Nodes have fields for line, position in line, start and end position which is filled by parser.DefaultTreeListener
+    Nodes have fields for line, position in line, start and end position which is filled by parser.DefaultTreeListener. Counting starts with 0, end positions are included, new lines are counted
 
 * Syntax highlighting
   + Use Parse tree, not pattern matching
