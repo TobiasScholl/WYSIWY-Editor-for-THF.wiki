@@ -1,7 +1,7 @@
 # Editor
 ## [Feature Implementation](feature_implementation)
-## [User documentation](User documentation)
-## [Developer documentation](Developer documentation)
+## [User documentation](user_documentation)
+## [Developer documentation](developer_documentation)
 
 # Prover
 ## Prover Installation
