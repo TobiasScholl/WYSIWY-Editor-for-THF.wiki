@@ -1,1 +1,0 @@
-[Symbol Substitution](symbol_substitution)
