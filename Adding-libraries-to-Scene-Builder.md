@@ -1,0 +1,1 @@
+If you want to include references to external libraries to JavaFX Scene Builder open _Library Settings **>** JAR/FXML Manager **>** Actions: Search repositories_ and search for a specific Group or artifact ID, select the desired result and add the JAR.
